@@ -1,0 +1,61 @@
+import type { IcdEntry } from '@/types'
+
+// Zjednodušený výber kódov ICD-10 pre účely prototypu (simulované lokálne dáta).
+export const catalog: IcdEntry[] = [
+  { code: 'I10', title: 'Esenciálna (primárna) hypertenzia', chapter: 'IX - Ochorenia obehovej sústavy' },
+  { code: 'I25.1', title: 'Aterosklerotická choroba srdca', chapter: 'IX - Ochorenia obehovej sústavy' },
+  { code: 'I48', title: 'Fibrilácia a flutter predsiení', chapter: 'IX - Ochorenia obehovej sústavy' },
+  { code: 'I63.9', title: 'Mozgová príhoda, nešpecifikovaná', chapter: 'IX - Ochorenia obehovej sústavy' },
+  { code: 'I80.2', title: 'Flebitída a tromboflebitída hlbokých ciev dolných končatín', chapter: 'IX - Ochorenia obehovej sústavy' },
+  { code: 'E11', title: 'Diabetes mellitus 2. typu', chapter: 'IV - Endokrinné, nutričné a metabolické ochorenia' },
+  { code: 'E11.9', title: 'Diabetes mellitus 2. typu bez komplikácií', chapter: 'IV - Endokrinné, nutričné a metabolické ochorenia' },
+  { code: 'E78.5', title: 'Hyperlipidémia, nešpecifikovaná', chapter: 'IV - Endokrinné, nutričné a metabolické ochorenia' },
+  { code: 'E04.1', title: 'Nodulárna struma netoxická', chapter: 'IV - Endokrinné, nutričné a metabolické ochorenia', rare: true },
+  { code: 'E85.4', title: 'Sekundárna systémová amyloidóza', chapter: 'IV - Endokrinné, nutričné a metabolické ochorenia', rare: true },
+  { code: 'J06.9', title: 'Akútna infekcia horných dýchacích ciest, nešpecifikovaná', chapter: 'X - Ochorenia dýchacej sústavy' },
+  { code: 'J18.9', title: 'Pneumónia, organizmus nešpecifikovaný', chapter: 'X - Ochorenia dýchacej sústavy' },
+  { code: 'J45.9', title: 'Astma, nešpecifikovaná', chapter: 'X - Ochorenia dýchacej sústavy' },
+  { code: 'J44.1', title: 'Chronická obštrukčná choroba pľúc s akútnou exacerbáciou', chapter: 'X - Ochorenia dýchacej sústavy' },
+  { code: 'J84.1', title: 'Ostatné medzizušnicové pľúcne ochorenia s fibrózou', chapter: 'X - Ochorenia dýchacej sústavy', rare: true },
+  { code: 'J96.0', title: 'Akútne zlyhanie dýchania', chapter: 'X - Ochorenia dýchacej sústavy' },
+  { code: 'A41.9', title: 'Septikémia, infekčný činiteľ nešpecifikovaný', chapter: 'I - Infekčné a parazitárne ochorenia' },
+  { code: 'B18.1', title: 'Chronická hepatitída B bez deltového činidla', chapter: 'I - Infekčné a parazitárne ochorenia' },
+  { code: 'B34.9', title: 'Vírusová infekcia, nešpecifikovaná', chapter: 'I - Infekčné a parazitárne ochorenia' },
+  { code: 'C18.9', title: 'Nádor hrubého čreva, nešpecifikovaný', chapter: 'II - Novotvary' },
+  { code: 'C50.9', title: 'Nádor prsníka, nešpecifikovaný', chapter: 'II - Novotvary' },
+  { code: 'C34.9', title: 'Nádor pľúc, nešpecifikovaný', chapter: 'II - Novotvary' },
+  { code: 'C91.0', title: 'Akútna lymfoblastová leukémia', chapter: 'II - Novotvary', rare: true },
+  { code: 'K35.9', title: 'Akútna apendicitída, nešpecifikovaná', chapter: 'XI - Ochorenia tráviacej sústavy' },
+  { code: 'K25', title: 'Vred žalúdka', chapter: 'XI - Ochorenia tráviacej sústavy' },
+  { code: 'K29.7', title: 'Gastritída, nešpecifikovaná', chapter: 'XI - Ochorenia tráviacej sústavy' },
+  { code: 'K56.7', title: 'Ileus, nešpecifikovaný', chapter: 'XI - Ochorenia tráviacej sústavy' },
+  { code: 'K74.6', title: 'Iná a nešpecifikovaná cirhóza pečene', chapter: 'XI - Ochorenia tráviacej sústavy' },
+  { code: 'K76.0', title: 'Tuková degenerácia pečene, neklasifikovaná inde', chapter: 'XI - Ochorenia tráviacej sústavy' },
+  { code: 'K85.9', title: 'Akútna pankreatitída, nešpecifikovaná', chapter: 'XI - Ochorenia tráviacej sústavy' },
+  { code: 'M17.9', title: 'Gonarthróza, nešpecifikovaná', chapter: 'XIII - Ochorenia kostí a kĺbov' },
+  { code: 'M54.5', title: 'Bolesť chrbta v hrudnej oblasti', chapter: 'XIII - Ochorenia kostí a kĺbov' },
+  { code: 'M81.0', title: 'Postmenopauzálna osteoporóza', chapter: 'XIII - Ochorenia kostí a kĺbov' },
+  { code: 'G40.9', title: 'Epilepsia, nešpecifikovaná', chapter: 'VI - Ochorenia nervovej sústavy' },
+  { code: 'G20', title: 'Parkinsonova choroba', chapter: 'VI - Ochorenia nervovej sústavy' },
+  { code: 'G61.0', title: 'Guillainov-Barrého syndróm', chapter: 'VI - Ochorenia nervovej sústavy', rare: true },
+  { code: 'G93.4', title: 'Encefalopatia, nešpecifikovaná', chapter: 'VI - Ochorenia nervovej sústavy' },
+  { code: 'N18.9', title: 'Chronické ochorenie obličiek, nešpecifikované', chapter: 'XIV - Ochorenia močového ústrojenstva' },
+  { code: 'N39.0', title: 'Infekcia močových ciest, miesto nešpecifikované', chapter: 'XIV - Ochorenia močového ústrojenstva' },
+  { code: 'N40', title: 'Hyperplázia prostaty', chapter: 'XIV - Ochorenia močového ústrojenstva' },
+  { code: 'F32.1', title: 'Stredne ťažká depresívna epizóda', chapter: 'V - Duševné poruchy a poruchy správania' },
+  { code: 'F41.1', title: 'Generalizovaná úzkostná porucha', chapter: 'V - Duševné poruchy a správania' },
+  { code: 'F10.2', title: 'Mentálne a správanistické poruchy v dôsledku užívania alkoholu, závislosť', chapter: 'V - Duševné poruchy a správania' },
+  { code: 'S06.9', title: 'Poranenie hlavy, intrakraniálne poranenie, nešpecifikované', chapter: 'XIX - Poranenia, otravy' },
+  { code: 'S72.0', title: 'Zlomenina krčku stehnovej kosti', chapter: 'XIX - Poranenia, otravy' },
+  { code: 'T82.7', title: 'Infekcia a zápalový proces v dôsledku protézy a implantátu', chapter: 'XIX - Poranenia, otravy', rare: true },
+  { code: 'Z51.1', title: 'Opatrenia zdravotníckeho zariadenia, chemoterapia', chapter: 'XXI - Faktory ovplyvňujúce zdravotný stav' },
+  { code: 'Z79.4', title: 'Dlhodobé užívanie steroidov', chapter: 'XXI - Faktory ovplyvňujúce zdravotný stav' },
+  { code: 'L03.1', title: 'Celulitída a absces končatín', chapter: 'XII - Ochorenia kože' },
+  { code: 'L40.9', title: 'Psoriáza, nešpecifikovaná', chapter: 'XII - Ochorenia kože' },
+]
+
+export const chapters = [...new Set(catalog.map((e) => e.chapter))]
+
+export function findEntry(code: string): IcdEntry | undefined {
+  return catalog.find((e) => e.code === code)
+}
