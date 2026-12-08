@@ -14,7 +14,7 @@ prehliadača.
 
 ```bash
 npm install
-npm run dev      # vývojový server (http://localhost:5173)
+npm run dev      # vývojový server 
 npm run build    # produkčný build do dist/
 ```
 
@@ -45,28 +45,25 @@ rozlíšenie). Video neobsahuje žiadne osobné údaje.
 
 ## Použitie AI
 
-Pri vývoji prototypu som použil AI nástroje (Kimi) — na generovanie kódu
-jednotlivých komponentov, ladenie štýlov a overenie funkčnosti. Pôvodné návrhy
-(dizajn systém, štruktúra stránok, simulovaný model) som vytvoril sám a AI
-používam ako pomoc pri implementácii a revízii, nie ako náhradu vlastného
-rozhodovania. Celý kód som si prešiel, pochopil a upravil podľa potreby.
+Pri implementácii prototypu boli v čiastkových fázach využité AI nástroje (Kimi)
+ako podpora pri ladení kódu, štýlov a overovaní funkčnosti. Koncept, dizajn systém,
+štruktúra stránok a simulovaný model sú výsledkom vlastného návrhu.
 
 ## Zmeny oproti digitálnemu prototypu
 
-[UPRAVIŤ podľa toho, ako vyzeral digitálny prototyp z 2. odovzdávky — vypíš
-konkrétne veci, nie všeobecnosti. Príklad štruktúry:]
-
-- Zjednotený dizajnový systém (farby, typografia, komponenty) — v digitálnom
-  prototype boli rozdielne štýly medzi obrazovkami.
-- Pridaná obrazovka „Výkon modelu" s metrikami, v prototypu nebola.
-- Ovládanie bolo v prototypu čiastočne len dekoratívne (tlačidlá bez odozvy),
-  vo finálnom prototype je všetko funkčné vrátane ručného pridávania kódov.
-- Doplnený problémový scenár: prázdny výsledok modelu s navigáciou do katalógu.
-- Responzívne správanie — bocné menu sa na mobile mení na horný panel.
+| Problém alebo zistenie | Vykonaná zmena | Zdroj rozhodnutia | Stav overenia |
+|---|---|---|---|
+| Digitálny prototyp mal každú obrazovku v inom štýle (wireframe bez jednotných farieb a komponentov) | Zavedený konzistentný dizajnový systém: tmavá navigácia, jednotné kartičky, tlačidlá a badge | požiadavka zadania + 1. používateľské testovanie | overené — všetkých 7 obrazoviek používa rovnaké komponenty |
+| V prototypu (003, 004) bolo úpravu a manuálne pridanie kódu riešené samostatnými obrazovkami, používateľ sa strácal v prechodoch | Úprava, vyradenie aj manuálne pridanie kódu sú priamo v obrazovke výsledku, cez dialóg, bez odchodu zo stránky | 1. používateľské testovanie — testovacia osoba nevedela, ako sa vrátiť späť | overené |
+| Prototyp zobrazoval len kódy bez miery istoty modelu (002 — len tlačidlá Zmeniť/Odstrániť), používateľ nevedel, ktorému návrhu veriť | Ku každému kódu pribudlo percento istoty a farebný ukazovateľ (zelená/oranžová/červená) | vlastné zistenie pri porovnaní s cieľom bakalárskeho projektu (dôraz na chybné návrhy pri zriedkavých diagnózach) | overené — vizuálne odlíšenie funguje aj v problémovom scenári (E85.4 s nízkou istotou) |
+| Prototyp nemal riešený stav, keď model nič nenájde (obrazovka 006 len zobrazila upozornenie, bez ďalšej akcie) | Doplnený problémový scenár: prázdny výsledok s upozornením a priamym tlačidlom „Vyhľadať kód ručne" do katalógu | požiadavka zadania (problémový/neštandardný scenár) | overené v ukážke vo videoprezentácii |
+| Samostatná obrazovka „Hotovo — súbor kódov je pripravený" (005B) bola zbytočným krokom | Nahradená stavom „dokončené" priamo v zozname správ a histórii | zjednodušenie hlavného scenára | overené |
+| Prototyp mal len jednoduchú hlavnú stránku s červeným upozornením (007) | Prehľad so štatistikami, históriou správ a poslednými kódmi; obrazovky História, Katalóg ICD, Výkon modelu a Návod vôbec v prototypu neboli | rozšírenie rozsahu podľa požiadavky (viacstránková aplikácia) | overené |
+| Prototyp bol navrhnutý len pre desktop | Responzívne rozloženie — bočné menu sa na mobilnom rozložení mení na horný panel s horizontálnym listovaním | požiadavka zadania (responzivita) | overené v ukážke vo videoprezentácii |
 
 ## FigJam
 
-Projekt FigJam: **[DOPLNIŤ ODKAZ]**
+Projekt FigJam: https://www.figma.com/board/sOPTcpUZTn6CULwK0f0JVe/Untitled?node-id=0-1&t=itJfpOp34lWMfE4k-1
 
 V projekte sú:
 - obrázky implementovaného prototypu (screenshoty všetkých obrazoviek),
@@ -76,21 +73,5 @@ V projekte sú:
 
 ## Figma Design
 
-Odkaz na projekt Figma Design: **[DOPLNIŤ ODKAZ]**
+Odkaz na projekt Figma Design: https://www.figma.com/design/ECugUDVJRBvaqma0Wkf3Kx/UX-Korolevych-Vadym---Prototyp?node-id=0-1&t=qIyeYanefMo8Anut-1
 
-## Druhé používateľské testovanie
-
-[UPRAVIŤ podľa reálneho testovania — doplniť meno/rolu testovacej osoby,
-dátum a výsledky. Príklad štruktúry:]
-
-Testovanie prebehlo [DÁTUM] s [KTO – napr. spolužiaci, nie IT]. Testovacia
-osoba vykonala hlavný scenár a problémový scenár bez pomoci.
-
-| Úloha | 1. testovanie (digitálny prototyp) | 2. testovanie (implementovaný prototyp) |
-|---|---|---|
-| Vytvoriť novú správu a analyzovať ju | [napr. úspešne za 2 min, 2 chyby] | [napr. úspešne za 40 s, bez chýb] |
-| Rozoznať nespoľahlivý návrh modelu | [výsledok] | [výsledok] |
-| Vysporiadať sa s prázdnym výsledkom | scenár neexistoval | [výsledok] |
-
-Zmeny medzi testovaniami: [čo sa zmenilo v prototypu na základe prvého
-testovania a ako to ovplyvnilo výsledky druhého].
